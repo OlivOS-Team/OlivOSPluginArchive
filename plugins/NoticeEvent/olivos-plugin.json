@@ -3,9 +3,11 @@
   "namespace": "NoticeEvent",
   "summary": "部分群消息通知事件（OlivOS 插件）",
   "description": "部分群消息通知事件（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/225（作者：昨夜惊梦）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
-    "论坛归档"
+    "事件通知",
+    "群管",
+    "群聊"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

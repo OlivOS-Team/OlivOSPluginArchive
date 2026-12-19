@@ -3,9 +3,11 @@
   "namespace": "GAUtopia",
   "summary": "小型桌游-乌托邦引擎轻量版beta",
   "description": "小型桌游-乌托邦引擎轻量版beta\n\n原论坛发布帖：https://forum.olivos.run/d/876（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "entertainment",
   "tags": [
-    "论坛归档"
+    "桌游",
+    "游戏",
+    "乌托邦引擎"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

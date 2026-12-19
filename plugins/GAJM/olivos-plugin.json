@@ -5,7 +5,9 @@
   "description": "青果 JM 下载插件（GAJM），用于在群聊中下载 JM 内容。\n\n原论坛发布帖：https://forum.olivos.run/d/883（作者：Poothser）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "下载",
+    "漫画",
+    "jm"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

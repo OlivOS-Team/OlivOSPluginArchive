@@ -5,8 +5,9 @@
   "description": "随机发送小猪表情图片的 OlivOS 娱乐插件。\n\n原论坛发布帖：https://forum.olivos.run/d/927（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "entertainment",
   "tags": [
-    "娱乐",
-    "表情包"
+    "随机",
+    "表情包",
+    "娱乐"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

@@ -5,7 +5,8 @@
   "description": "另一个天气插件【有气象和预报】\n\n原论坛发布帖：https://forum.olivos.run/d/156（作者：昨夜惊梦）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "天气",
+    "查询"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

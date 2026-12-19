@@ -5,7 +5,9 @@
   "description": "【三角洲价格查询插件】十分钟更新一次交易行物品价格数据\n\n原论坛发布帖：https://forum.olivos.run/d/867（作者：sankrea）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "三角洲行动",
+    "查询",
+    "价格"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

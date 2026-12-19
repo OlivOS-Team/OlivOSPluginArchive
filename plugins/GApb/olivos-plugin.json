@@ -5,7 +5,9 @@
   "description": "群记事板插件（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/861（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "记事板",
+    "群聊",
+    "任务"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

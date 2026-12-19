@@ -5,7 +5,9 @@
   "description": "服务器运行状态查看(文字版）\n\n原论坛发布帖：https://forum.olivos.run/d/397（作者：昨夜惊梦）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "服务器",
+    "状态",
+    "监控"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

@@ -5,7 +5,9 @@
   "description": "一言插件：调用hitokoto一言api\n\n原论坛发布帖：https://forum.olivos.run/d/348（作者：anyono）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "一言",
+    "随机",
+    "文本"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

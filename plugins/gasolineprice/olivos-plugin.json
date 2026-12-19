@@ -5,7 +5,8 @@
   "description": "全国油价查询（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/58（作者：zyjm）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "油价",
+    "查询"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

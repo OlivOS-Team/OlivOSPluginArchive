@@ -3,9 +3,11 @@
   "namespace": "Favor_ninelamp",
   "summary": "好感度系统与自定义回复",
   "description": "好感度系统与自定义回复\n\n原论坛发布帖：https://forum.olivos.run/d/243（作者：NineLamp）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "entertainment",
   "tags": [
-    "论坛归档"
+    "好感度",
+    "自定义回复",
+    "互动"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

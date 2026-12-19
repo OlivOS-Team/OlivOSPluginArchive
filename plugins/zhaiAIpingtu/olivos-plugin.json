@@ -3,9 +3,11 @@
   "namespace": "zhaiAIpingtu",
   "summary": "AI绘画插件（基于御坂API）",
   "description": "AI绘画插件（基于御坂API）\n\n原论坛发布帖：https://forum.olivos.run/d/373（作者：zhaijifu67）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "entertainment",
   "tags": [
-    "论坛归档"
+    "ai绘画",
+    "图片生成",
+    "ai"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

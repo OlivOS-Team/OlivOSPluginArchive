@@ -5,7 +5,9 @@
   "description": "【DreamWorld】用户系统\n\n原论坛发布帖：https://forum.olivos.run/d/50（作者：AmberKeter）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "用户系统",
+    "dreamworld",
+    "账号绑定"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

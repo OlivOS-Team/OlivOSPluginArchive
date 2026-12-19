@@ -3,9 +3,11 @@
   "namespace": "setu",
   "summary": "来点涩图（ 插件发布",
   "description": "来点涩图（ 插件发布\n\n原论坛发布帖：https://forum.olivos.run/d/133（作者：zyjm）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "entertainment",
   "tags": [
-    "论坛归档"
+    "随机图片",
+    "图片",
+    "娱乐"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

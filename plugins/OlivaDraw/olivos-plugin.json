@@ -5,7 +5,9 @@
   "description": "OlivaDraw图片抽卡\n\n原论坛发布帖：https://forum.olivos.run/d/64（作者：Fitz161）。本条目为 OlivOS 论坛插件市场版块的延伸归档；已修正打包时的 namespace 命名错误，其余 OPK 内容保持原样。",
   "category": "entertainment",
   "tags": [
-    "论坛归档"
+    "抽卡",
+    "图片",
+    "娱乐"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

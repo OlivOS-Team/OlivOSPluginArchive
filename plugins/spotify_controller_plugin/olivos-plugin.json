@@ -5,7 +5,9 @@
   "description": "通过 API 控制 Spotify 播放的 OlivOS 工具插件。\n\n原论坛发布帖：https://forum.olivos.run/d/901（作者：盛世泪痕）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "音乐"
+    "spotify",
+    "音乐",
+    "播放控制"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

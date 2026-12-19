@@ -5,7 +5,9 @@
   "description": "我的世界服务器状态查询插件\n\n原论坛发布帖：https://forum.olivos.run/d/853（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "minecraft",
+    "服务器",
+    "查询"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

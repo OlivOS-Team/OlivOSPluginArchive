@@ -5,8 +5,9 @@
   "description": "调用 NovelAI 官方接口生成图片的 QQ 插件，支持标签查询与群聊安全控制。\n\n原论坛发布帖：https://forum.olivos.run/d/899（作者：盛世泪痕）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "entertainment",
   "tags": [
-    "ai",
-    "绘图"
+    "ai绘画",
+    "novelai",
+    "图片生成"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

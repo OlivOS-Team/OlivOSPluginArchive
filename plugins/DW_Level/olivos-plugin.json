@@ -3,9 +3,11 @@
   "namespace": "DW_Level",
   "summary": "【DreamWorld】权限系统",
   "description": "【DreamWorld】权限系统\n\n原论坛发布帖：https://forum.olivos.run/d/537（作者：AmberKeter）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
-    "论坛归档"
+    "权限",
+    "dreamworld",
+    "管理"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

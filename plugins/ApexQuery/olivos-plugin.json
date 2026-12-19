@@ -5,7 +5,8 @@
   "description": "ApexQuery - ApexLegends的信息查询插件\n\n原论坛发布帖：https://forum.olivos.run/d/312（作者：Volador）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "apex",
+    "游戏查询"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

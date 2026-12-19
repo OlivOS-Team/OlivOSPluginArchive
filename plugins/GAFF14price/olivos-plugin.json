@@ -5,7 +5,9 @@
   "description": "最终幻想14查价插件\n\n原论坛发布帖：https://forum.olivos.run/d/895（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "ff14",
+    "游戏查询",
+    "价格"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

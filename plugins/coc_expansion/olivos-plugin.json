@@ -5,7 +5,10 @@
   "description": "coc与dg扩展，并可能修正了青果部分错误\n\n原论坛发布帖：https://forum.olivos.run/d/318（作者：Coffee）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "trpg",
   "tags": [
-    "论坛归档"
+    "coc",
+    "dg",
+    "规则",
+    "跑团"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

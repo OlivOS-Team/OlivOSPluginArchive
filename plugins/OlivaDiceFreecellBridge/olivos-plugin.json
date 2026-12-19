@@ -3,9 +3,11 @@
   "namespace": "OlivaDiceFreecellBridge",
   "summary": "将 OlivaDice 日志链接接入 Freecell Log Studio 的桥接插件。",
   "description": "将 OlivaDice 日志链接接入 Freecell Log Studio 的桥接插件。\n\n原论坛发布帖：https://forum.olivos.run/d/934（作者：Freecell）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "trpg",
   "tags": [
-    "trpg",
+    "olivadice",
+    "log",
+    "跑团",
     "日志"
   ],
   "license": "NOASSERTION",

@@ -3,9 +3,11 @@
   "namespace": "usual_deck",
   "summary": "简单的不放回deck",
   "description": "简单的不放回deck\n\n原论坛发布帖：https://forum.olivos.run/d/390（作者：NULL）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "trpg",
   "tags": [
-    "论坛归档"
+    "牌堆",
+    "抽牌",
+    "跑团"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

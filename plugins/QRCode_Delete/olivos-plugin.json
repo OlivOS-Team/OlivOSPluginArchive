@@ -3,9 +3,11 @@
   "namespace": "QRCode_Delete",
   "summary": "识别并撤回二维码（OlivOS 插件）",
   "description": "识别并撤回二维码（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/582（作者：lacimoc）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
-    "论坛归档"
+    "二维码",
+    "撤回",
+    "群管"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

@@ -5,7 +5,9 @@
   "description": "【机械降佛/HotokeAI】你说得对但是，机械降佛，是一款基于HotokeAI的，主修佛教和心理学的赛博佛陀。\n\n原论坛发布帖：https://forum.olivos.run/d/354（作者：仑质）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "ai",
+    "问答",
+    "聊天"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

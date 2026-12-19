@@ -3,9 +3,11 @@
   "namespace": "OlivOS_OB115",
   "summary": "OlivOS_OB115",
   "description": "OlivOS_OB115\n\n原论坛发布帖：https://forum.olivos.run/d/281（作者：super1207）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "adapter",
   "tags": [
-    "论坛归档"
+    "onebot",
+    "协议端",
+    "适配器"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

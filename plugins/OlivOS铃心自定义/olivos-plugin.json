@@ -5,7 +5,9 @@
   "description": "OlivOS-铃心自定义本地\n\n原论坛发布帖：https://forum.olivos.run/d/608（作者：Mance）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "自定义回复",
+    "铃心",
+    "miraicq"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

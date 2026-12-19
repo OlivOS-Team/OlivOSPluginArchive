@@ -5,7 +5,9 @@
   "description": "文字转语音 text2voice\n\n原论坛发布帖：https://forum.olivos.run/d/259（作者：昨夜惊梦）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "语音",
+    "tts",
+    "工具"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

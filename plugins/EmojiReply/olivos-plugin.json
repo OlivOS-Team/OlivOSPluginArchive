@@ -5,6 +5,8 @@
   "description": "对指定用户消息进行表情回复的 OlivOS 娱乐插件。\n\n原论坛发布帖：https://forum.olivos.run/d/891（作者：xiali_baixue）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "entertainment",
   "tags": [
+    "表情",
+    "自动回复",
     "娱乐"
   ],
   "license": "NOASSERTION",

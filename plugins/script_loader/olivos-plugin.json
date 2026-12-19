@@ -5,7 +5,9 @@
   "description": "[ScriptLoader] - 轻量级脚本插件托盘\n\n原论坛发布帖：https://forum.olivos.run/d/77（作者：雨舟）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "utility",
   "tags": [
-    "论坛归档"
+    "脚本",
+    "开发",
+    "加载器"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

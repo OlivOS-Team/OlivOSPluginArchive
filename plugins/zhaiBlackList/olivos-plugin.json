@@ -3,9 +3,11 @@
   "namespace": "zhaiBlackList",
   "summary": "黑名单（禁言/踢出自动黑名单，手动增加删除黑名单）",
   "description": "黑名单（禁言/踢出自动黑名单，手动增加删除黑名单）\n\n原论坛发布帖：https://forum.olivos.run/d/391（作者：宅爷）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
-    "论坛归档"
+    "黑名单",
+    "禁言",
+    "群管"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

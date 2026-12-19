@@ -5,7 +5,9 @@
   "description": "【娱乐插件】Choose!\n\n原论坛发布帖：https://forum.olivos.run/d/316（作者：Darksea）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
   "category": "entertainment",
   "tags": [
-    "论坛归档"
+    "随机选择",
+    "互动",
+    "娱乐"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",

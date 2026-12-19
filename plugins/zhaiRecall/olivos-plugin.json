@@ -3,9 +3,11 @@
   "namespace": "zhaiRecall",
   "summary": "让骰娘撤回某条消息（OlivOS 插件）",
   "description": "让骰娘撤回某条消息（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/376（作者：zhaijifu67）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
-    "论坛归档"
+    "撤回",
+    "群管",
+    "消息管理"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
