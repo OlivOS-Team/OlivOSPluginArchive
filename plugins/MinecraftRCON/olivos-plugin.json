@@ -3,7 +3,7 @@
   "namespace": "MinecraftRCON",
   "summary": "Minecraft RCON远程控制",
   "description": "Minecraft RCON远程控制\n\n原论坛发布帖：https://forum.olivos.run/d/868（作者：黑桃A）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
     "minecraft",
     "rcon",

@@ -3,7 +3,7 @@
   "namespace": "web_hook",
   "summary": "web_hook（OlivOS 插件）",
   "description": "web_hook（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/214（作者：NULL）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "adapter",
   "tags": [
     "webhook",
     "api",

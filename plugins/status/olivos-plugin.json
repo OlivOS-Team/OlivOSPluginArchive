@@ -3,7 +3,7 @@
   "namespace": "status",
   "summary": "服务器运行状态查看(图片版）",
   "description": "服务器运行状态查看(图片版）\n\n原论坛发布帖：https://forum.olivos.run/d/396（作者：zyjm）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "admin",
   "tags": [
     "服务器",
     "状态",
