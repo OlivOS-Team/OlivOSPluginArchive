@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "namespace": "搜索",
+  "namespace": "OlivaSearch",
   "version": "0",
   "svn": 0,
   "forum_topic_id": 55,
@@ -12,8 +12,8 @@
   "archive_basis": "forum_mirror",
   "claim_status": "unclaimed",
   "original_license": "NOASSERTION",
-  "opk_sha256": "334af95416513e839cb392848be697579eafe99d6c0d43f8f676e66eba7bb7f9",
-  "opk_size": 3198,
-  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "opk_sha256": "76ab4b431cde58060689eabb48373beb480968ed279f7d08bb6b772b64594080",
+  "opk_size": 3005,
+  "notes": "从论坛附件中提取的 OPK；为修正打包时的 namespace 命名错误，已将 app.json 中的 namespace 由 搜索 改为 OlivaSearch 并重新打包，其余文件内容未修改。",
   "compat_mode": true
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "namespace": "OlivaDraw抽卡",
+  "namespace": "OlivaDraw",
   "version": "0",
   "svn": 1,
   "forum_topic_id": 64,
@@ -12,8 +12,8 @@
   "archive_basis": "forum_mirror",
   "claim_status": "unclaimed",
   "original_license": "NOASSERTION",
-  "opk_sha256": "66fbc86cfd6a0e3e6e7aa635296628efb8173e2b69ca403ad3377c13df895e51",
-  "opk_size": 3153,
-  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "opk_sha256": "e8323d66b0a350a41b0001fd455a7846208652c362e89dafc21807fdc16facf2",
+  "opk_size": 2973,
+  "notes": "从论坛附件中提取的 OPK；为修正打包时的 namespace 命名错误，已将 app.json 中的 namespace 由 OlivaDraw抽卡 改为 OlivaDraw 并重新打包，其余文件内容未修改。",
   "compat_mode": true
 }
