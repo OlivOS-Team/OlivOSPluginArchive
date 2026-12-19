@@ -77,4 +77,4 @@ PR 合并后，Release 与市场条目由维护者创建和登记，你无需操
 ## 许可证与版权
 
 - **你的插件**：版权与许可证完全归你所有；本仓库不会对你的 OPK 或源码主张任何额外权利。详见 [LICENSING.md](LICENSING.md)。
-- **本仓库自身的脚本、工作流、模板与文档**：采用 MIT License（`LICENSE` 文件待添加）；该许可证不适用于任何归档插件 OPK。
+- **本仓库自身的脚本、工作流、模板与文档**：采用 GNU Affero General Public License v3.0（AGPL-3.0，见根目录 [LICENSE](LICENSE)）；该许可证不适用于任何归档插件 OPK。
