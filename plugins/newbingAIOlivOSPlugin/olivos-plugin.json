@@ -3,11 +3,12 @@
   "namespace": "newbingAIOlivOSPlugin",
   "summary": "NewBing人工智能",
   "description": "NewBing人工智能\n\n原论坛发布帖：https://forum.olivos.run/d/386（作者：仑质）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
-  "category": "utility",
+  "category": "entertainment",
   "tags": [
     "ai",
     "聊天",
-    "newbing"
+    "newbing",
+    "实用工具"
   ],
   "license": "NOASSERTION",
   "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
