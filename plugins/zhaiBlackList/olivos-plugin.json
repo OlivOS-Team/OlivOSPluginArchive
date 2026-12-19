@@ -19,7 +19,13 @@
   "release": {
     "asset_name": "zhaiBlackList.opk"
   },
-  "dependencies": {},
+  "dependencies": {
+    "plugins": [
+      {
+        "namespace": "OlivaDiceCore"
+      }
+    ]
+  },
   "compatibility": {
     "min_olivos_svn": 100
   }

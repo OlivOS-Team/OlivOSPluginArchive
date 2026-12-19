@@ -19,7 +19,16 @@
   "release": {
     "asset_name": "FuRuleSt.opk"
   },
-  "dependencies": {},
+  "dependencies": {
+    "plugins": [
+      {
+        "namespace": "OlivaDiceCore"
+      },
+      {
+        "namespace": "OlivaDiceLogger"
+      }
+    ]
+  },
   "compatibility": {
     "min_olivos_svn": 50000
   }

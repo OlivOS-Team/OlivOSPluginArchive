@@ -19,7 +19,13 @@
   "release": {
     "asset_name": "zhaiChanceCustomEdit.opk"
   },
-  "dependencies": {},
+  "dependencies": {
+    "plugins": [
+      {
+        "namespace": "ChanceCustom"
+      }
+    ]
+  },
   "compatibility": {
     "min_olivos_svn": 190
   }

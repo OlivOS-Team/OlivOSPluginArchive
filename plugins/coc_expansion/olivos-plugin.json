@@ -19,7 +19,13 @@
   "release": {
     "asset_name": "coc_expansion.opk"
   },
-  "dependencies": {},
+  "dependencies": {
+    "plugins": [
+      {
+        "namespace": "OlivaDiceCore"
+      }
+    ]
+  },
   "compatibility": {
     "min_olivos_svn": 100
   }
