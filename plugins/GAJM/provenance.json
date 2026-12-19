@@ -11,9 +11,9 @@
   "archived_by": "OlivOSPluginHubAdmin",
   "archive_basis": "forum_mirror",
   "claim_status": "unclaimed",
-  "compat_mode": false,
+  "compat_mode": true,
   "original_license": "NOASSERTION",
   "opk_sha256": "43910f5d1716beb8d2254195c4675a500b75aea06a7ed416458692a847809f20",
   "opk_size": 5502838,
-  "notes": "从论坛附件中提取的 OPK，内容未修改。"
+  "notes": "从论坛附件中提取的 OPK，内容未修改。OPK 内 ZIP 成员名使用 Windows 反斜杠路径分隔符，按兼容模式处理。"
 }

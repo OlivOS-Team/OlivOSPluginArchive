@@ -17,7 +17,7 @@
 - `homepage`、`forum_url`：你的原论坛帖地址（`forum_url` 必填，并与 `provenance.json` 一致）；
 - `maintainers`：填写你的论坛账号（username）；如果没有论坛账号可填写显示名。如果愿意公开 GitHub 账号，可填写 `github`；若 OPK 的 `app.json` 缺少 `author`，市场页面会回退展示这里的账号（不影响 OlivOS 加载）；
 - `compatibility.min_olivos_svn`：对应 `app.json` 的 `compatible_svn`；若缺失按 OlivOS 默认值 `0` 记录；
-- `release.asset_name`：固定为 `<你的 namespace>.opk`；
+- `release.asset_name`：固定为 `<你的 namespace>.opk`；对于含非 ASCII 字符的 namespace，GitHub 会自动清理 Release 资产的实际文件名，但归档元数据仍记录为 `<namespace>.opk`；
 - 图标/截图（可选）：请使用绝对 HTTPS URL。
 
 ## provenance.json
@@ -36,7 +36,7 @@
 | `archived_by` | 是 | 归档维护者（如果你自行提交 PR，可填 `OlivOSPluginHubAdmin`） |
 | `archive_basis` | 是 | 归档依据：`forum_mirror`（论坛延伸归档，默认）、`author_authorized`（作者主动授权）、`author_claimed`（作者认领） |
 | `claim_status` | 是 | 认领状态：`unclaimed`（尚未认领，默认）或 `claimed`（作者已认领） |
-| `compat_mode` | 否 | 是否启用旧版兼容模式（默认 `false`）；为 `true` 时允许缺失 `version`/`svn`/`author`/`compatible_svn` 按 OlivOS 默认值处理、`svn` 小数或数字字符串取整数部分、Unicode `namespace`、以及忽略 `__MACOSX/` macOS 元数据 |
+| `compat_mode` | 否 | 是否启用旧版兼容模式（默认 `false`）；为 `true` 时允许缺失 `version`/`svn`/`author`/`compatible_svn` 按 OlivOS 默认值处理、`svn` 小数或数字字符串取整数部分、Unicode `namespace`、忽略 `__MACOSX/` macOS 元数据、将 ZIP 成员名中的反斜杠视为路径分隔符 |
 | `original_license` | 是 | 你的原始许可证；未知写 `NOASSERTION` |
 | `opk_sha256` | 是 | 用于 Release 的 OPK 原文件的 64 位小写 SHA-256（可用 `sha256sum <文件>` 或 PowerShell `Get-FileHash` 计算；如果原附件是 ZIP，计算从中取出的 `.opk` 文件） |
 | `opk_size` | 是 | 用于 Release 的 OPK 原文件字节数（1–104857600；如果原附件是 ZIP，填写取出的 `.opk` 大小） |

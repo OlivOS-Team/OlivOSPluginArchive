@@ -17,6 +17,7 @@
 - 你的插件会出现在新版插件市场中，展示原论坛帖中的署名、简介以及原论坛帖链接；
 - 插件 OPK 原文件会以 GitHub Release 资产的形式公开托管，用户无需登录论坛即可下载；
 - 如果你在论坛上传的是 ZIP 包（内含 OPK 与说明等），我们只会取出其中的 `.opk` 原文件并上传为 `<namespace>.opk`；外层 ZIP 不会上传到 Release，仅在 `provenance.json` 的 `original_filename` 中记录原附件名，`opk_sha256` / `opk_size` 对应取出的 OPK 文件；
+- 对于含非 ASCII 字符的 namespace，GitHub 会自动清理 Release 资产的实际文件名（例如 `OlivaDraw.opk` 或 `default.opk`），但 OPK 文件内容、归档元数据中的 `<namespace>.opk` 以及市场引用不受影响；
 - 归档不会改变你的原始许可证，也不会修改或重新打包你的 OPK 文件；
 - 你认领后，我们可以在 `provenance.json` 中记录你的认领状态、GitHub 账号等信息；
 - 如果你之后建立了自己的 GitHub 仓库，我们可以把市场条目迁移到你的仓库。
@@ -45,7 +46,7 @@ scripts/
 
 - `olivos-plugin.json`：记录插件简介、分类、作者署名、原论坛帖地址、许可证与 OPK 文件名等信息；其中 `license` 与你的原始许可证一致，未知时写 `NOASSERTION`，不会擅自替你把插件改成开源协议；
 - `provenance.json`：记录原论坛帖 ID 与链接、你的署名、原始附件名、版本号与 SVN、归档依据（`archive_basis`）、认领状态（`claim_status`）以及原始 OPK 的 SHA-256 和文件大小；
-- GitHub Release：每个版本对应一个 `<namespace>-v<version>` 的 Release，附件命名为 `<namespace>.opk`，内容与你发布的 OPK 原文件保持一致；
+- GitHub Release：每个版本对应一个 `<namespace>-v<version>` 的 Release，附件命名为 `<namespace>.opk`，内容与你发布的 OPK 原文件保持一致（非 ASCII namespace 的实际文件名以 GitHub 清理后的名称为准）；
 - 市场引用：新版插件市场通过 `pinned` 模式引用本仓库的 manifest 与 Release 下载地址，并展示原论坛帖链接。
 
 ## 你可以做什么

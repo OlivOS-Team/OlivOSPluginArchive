@@ -88,16 +88,26 @@ def main(argv: list[str] | None = None) -> int:
         errors.append(f"无法读取 provenance: {exc}")
 
     expected_name = f"{ns}.opk"
+    asset_path = asset_dir / expected_name
     if not asset_dir.is_dir():
         errors.append(f"资产目录不存在: {asset_dir}")
     else:
         opk_files = sorted(p for p in asset_dir.iterdir() if p.is_file() and p.suffix.lower() == ".opk")
-        if len(opk_files) != 1 or opk_files[0].name != expected_name:
+        if len(opk_files) != 1:
+            errors.append(
+                f"资产目录应只包含一个 {expected_name}，实际为: {[p.name for p in opk_files]}"
+            )
+        elif opk_files[0].name == expected_name:
+            asset_path = opk_files[0]
+        elif not ns.isascii():
+            # GitHub Releases 会清理非 ASCII 资产文件名（例如 default.opk）；
+            # Unicode namespace 按唯一 OPK 文件的内容哈希、app.json 与安全扫描结果校验。
+            asset_path = opk_files[0]
+        else:
             errors.append(
                 f"资产目录应只包含一个 {expected_name}，实际为: {[p.name for p in opk_files]}"
             )
 
-    asset_path = asset_dir / expected_name
     if not asset_path.is_file():
         errors.append(f"缺少 Release 资产: {expected_name}")
 

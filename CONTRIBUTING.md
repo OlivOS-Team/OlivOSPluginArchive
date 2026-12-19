@@ -44,7 +44,7 @@ plugins/
    - `license` 填写你的原始许可证；未知写 `NOASSERTION`；
    - `homepage` 与 `forum_url` 填原论坛帖地址；
    - `maintainers` 写明你的署名；如有 GitHub 账号可填写 `github`；
-   - `release.asset_name` 固定为 `<namespace>.opk`；
+   - `release.asset_name` 固定为 `<namespace>.opk`；对于含非 ASCII 字符的 namespace，GitHub 会自动清理 Release 资产的实际文件名，但归档元数据仍记录为 `<namespace>.opk`，校验按内容哈希进行；
    - 如填写 `icon` / `screenshots`，请使用绝对 HTTPS URL。
 3. 填写 `provenance.json` 时注意：
    - 如果你在论坛上传的附件本身是 `.opk`，直接使用原文件；如果附件是 ZIP 包，请解出其中唯一的 `.opk`（OPK 根目录应有 `app.json`），**不要修改 OPK 字节**；Release 只上传该 `.opk` 为 `<namespace>.opk`，外层 ZIP 不上传；`original_filename` 记录论坛原始附件名（`.zip` 或 `.opk`），`opk_sha256` / `opk_size` 对应取出的 OPK 文件；
@@ -54,7 +54,7 @@ plugins/
    - `original_license` 与 `olivos-plugin.json` 的 `license` 一致；
    - `archive_basis` 填 `forum_mirror`（论坛延伸归档，默认）或 `author_authorized` / `author_claimed`（作者主动授权/认领）；
    - `claim_status` 填 `unclaimed` 或 `claimed`；填 `claimed` 时必须同时填写 `claimed_by` 与 `claimed_at`；
-   - `compat_mode`（可选布尔值，默认 `false`）：仅当旧插件依赖兼容策略（缺失 `version`/`svn`/`author`/`compatible_svn`、`svn` 小数/数字字符串、Unicode `namespace`、含 `__MACOSX/` 等 macOS 元数据）时填写 `true`；正常新插件保持 `false` 或省略；
+   - `compat_mode`（可选布尔值，默认 `false`）：仅当旧插件依赖兼容策略（缺失 `version`/`svn`/`author`/`compatible_svn`、`svn` 小数/数字字符串、Unicode `namespace`、含 `__MACOSX/` 等 macOS 元数据、ZIP 成员名使用 Windows 反斜杠路径分隔符）时填写 `true`；正常新插件保持 `false` 或省略；
    - `opk_sha256`、`opk_size` 必须与实际 OPK 文件一致（可用 `sha256sum` 或 PowerShell `Get-FileHash` 计算）；
    - 各字段详细说明见 [templates/README.md](templates/README.md)。
 4. **不要**把 OPK、压缩包或源码提交到本仓库；OPK 只通过 GitHub Release 发布；

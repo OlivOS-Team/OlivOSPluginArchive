@@ -14,6 +14,6 @@
   "original_license": "NOASSERTION",
   "opk_sha256": "f2de9d3686c69757b3e7950e9ee77fb88dbd34f36b6a11939b8ae780cb5327f9",
   "opk_size": 925216,
-  "notes": "原论坛附件中提取的 OPK，未修改内容。",
-  "compat_mode": false
+  "notes": "原论坛附件中提取的 OPK，未修改内容。OPK 内 ZIP 成员名使用 Windows 反斜杠路径分隔符，按兼容模式处理。",
+  "compat_mode": true
 }
