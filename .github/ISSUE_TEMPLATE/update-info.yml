@@ -1,0 +1,84 @@
+name: 更新信息 / 版本申请
+description: 原作者申请更新已归档插件的信息，或发布新版本 OPK
+title: "[更新信息] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果你的插件已经在本仓库归档，可以通过这里更新展示信息或发布新版本。
+
+        新版本的 OPK 会作为新的 GitHub Release 资产发布，不会覆盖旧版本；你的版权与原始许可证始终归你所有。如果你希望下架或迁移到自己的 GitHub 仓库，请使用「下架 / 迁移申请」。
+  - type: input
+    id: namespace
+    attributes:
+      label: 你的插件 namespace
+      placeholder: ExamplePlugin
+    validations:
+      required: true
+  - type: input
+    id: forum_url
+    attributes:
+      label: 你的原论坛帖链接
+      placeholder: https://forum.olivos.run/d/123
+    validations:
+      required: true
+  - type: dropdown
+    id: identity
+    attributes:
+      label: 你的身份
+      options:
+        - 我是本插件原作者
+        - 我受原作者委托提交
+    validations:
+      required: true
+  - type: checkboxes
+    id: update_items
+    attributes:
+      label: 需要更新的内容（可多选）
+      options:
+        - label: 简介或描述
+        - label: 分类或标签
+        - label: 作者署名或维护者信息
+        - label: 主页 / 仓库 / 论坛帖链接
+        - label: 许可证
+        - label: 发布新版本 OPK
+        - label: 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 具体更新内容
+      description: 请写明需要修改成什么；如果是新版本，请注明新版本号、SVN、更新日志和 OPK 附件文件名。
+      placeholder: |
+        例如：
+        - 简介改为：……
+        - 发布新版本 v1.1.0（SVN 2），附件名 ExamplePlugin.opk，更新内容：……
+    validations:
+      required: true
+  - type: input
+    id: new_version
+    attributes:
+      label: 新版本号（如适用）
+      placeholder: 1.1.0
+  - type: input
+    id: new_svn
+    attributes:
+      label: 新版本 SVN（如适用）
+      placeholder: "2"
+  - type: input
+    id: license
+    attributes:
+      label: 新的许可证（如适用）
+      description: 如需更正许可证请填写；保持现状可留空。
+      placeholder: MIT / Apache-2.0 / NOASSERTION
+  - type: input
+    id: github
+    attributes:
+      label: 你的 GitHub 用户名（如希望补充）
+      placeholder: your-github-name
+  - type: textarea
+    id: notes
+    attributes:
+      label: 其他补充说明
+      description: 可选：新版本 OPK 的获取方式（如论坛附件链接/文件名）、其他需要说明的事项。

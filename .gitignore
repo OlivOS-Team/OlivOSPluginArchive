@@ -1,0 +1,7 @@
+*.opk
+*.zip
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db

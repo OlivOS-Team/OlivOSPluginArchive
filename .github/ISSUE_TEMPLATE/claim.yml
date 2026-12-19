@@ -1,0 +1,50 @@
+name: 作者认领 / 确认归档
+description: 原作者认领本仓库中已归档的插件，补充或更正信息
+title: "[作者认领] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果你的插件已经在本仓库归档，欢迎认领！本仓库是 OlivOS 论坛「插件市场」版块的延伸归档；认领后我们会在 `provenance.json` 中记录你的认领状态（`claim_status: claimed`），并可补充你的 GitHub 账号、许可证或最新版本信息。
+
+        你的插件版权与许可证始终归你所有；你也可以随时要求下架或迁移到你自己的 GitHub 仓库。
+  - type: input
+    id: namespace
+    attributes:
+      label: 你的插件 namespace
+      placeholder: ExamplePlugin
+    validations:
+      required: true
+  - type: input
+    id: forum_url
+    attributes:
+      label: 你的原论坛帖链接
+      placeholder: https://forum.olivos.run/d/123
+    validations:
+      required: true
+  - type: dropdown
+    id: identity
+    attributes:
+      label: 你的身份
+      options:
+        - 我是本插件原作者
+        - 我受原作者委托认领
+    validations:
+      required: true
+  - type: input
+    id: github
+    attributes:
+      label: 你的 GitHub 用户名（可选）
+      description: 如果愿意公开，我们会记录在 manifest 的 maintainers 或 provenance 中。
+      placeholder: your-github-name
+  - type: input
+    id: license
+    attributes:
+      label: 你的插件许可证（可选）
+      description: 如果你希望补充或更正许可证，请填写；保持现状可留空。
+      placeholder: MIT / Apache-2.0 / NOASSERTION
+  - type: textarea
+    id: notes
+    attributes:
+      label: 你希望确认或更正的内容
+      description: 例如署名、简介、链接、最新版本，或你希望如何展示你的插件。

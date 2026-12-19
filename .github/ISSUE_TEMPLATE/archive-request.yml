@@ -1,0 +1,44 @@
+name: 插件归档申请
+description: 原作者申请将自己的 OlivOS 插件归档到本仓库
+title: "[归档申请] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎！本仓库是 OlivOS 论坛「插件市场」版块的延伸归档。如果你还没有自己的 GitHub 仓库，可以在这里申请归档，让用户无需登录论坛即可下载你的插件。
+
+        你的插件版权与许可证始终归你所有，你随时可以要求更新、下架或迁移到自己的 GitHub 仓库。
+  - type: input
+    id: namespace
+    attributes:
+      label: 你的插件 namespace
+      placeholder: ExamplePlugin
+    validations:
+      required: true
+  - type: input
+    id: forum_url
+    attributes:
+      label: 你的插件发布帖链接
+      placeholder: https://forum.olivos.run/d/123
+    validations:
+      required: true
+  - type: dropdown
+    id: identity
+    attributes:
+      label: 你的身份
+      options:
+        - 我是本插件原作者
+        - 我受原作者委托提交
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: 你的插件许可证
+      description: 请填写你的原始许可证；如果不确定或未指定，请填 NOASSERTION，我们不会擅自更改你的许可证。
+      placeholder: MIT / NOASSERTION
+  - type: textarea
+    id: notes
+    attributes:
+      label: 其他想告诉我们的信息
+      description: 可选：版本号、SVN、OPK 附件文件名、分类建议、更新说明等。

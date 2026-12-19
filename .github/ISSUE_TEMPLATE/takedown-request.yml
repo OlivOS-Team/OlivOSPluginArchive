@@ -1,0 +1,44 @@
+name: 下架 / 迁移申请
+description: 原作者要求下架归档，或将插件迁移到自己的 GitHub 仓库
+title: "[下架/迁移] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果你是这里某个归档插件的原作者，无论是否已经认领，你都可以随时要求下架或迁移归档，无需说明理由。我们会在确认后尽快处理，并同步更新插件市场中的条目。
+
+        如果只是想更新插件信息或发布新版本，请使用「更新信息 / 版本申请」。
+  - type: input
+    id: namespace
+    attributes:
+      label: 你的插件 namespace
+      placeholder: ExamplePlugin
+    validations:
+      required: true
+  - type: input
+    id: forum_url
+    attributes:
+      label: 你的原论坛帖链接
+      placeholder: https://forum.olivos.run/d/123
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 你希望我们做什么
+      options:
+        - 下架我的插件（删除或停用归档）
+        - 将我的插件迁移到我的 GitHub 仓库
+        - 其他与归档有关的问题
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 你的具体要求
+      description: 请告诉我们你希望如何处理；如果希望迁移到自己的 GitHub 仓库，请提供仓库地址。
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 你希望我们联系你的方式（可选）
+      description: 可选；用于核对原作者身份，例如论坛账号或 GitHub 用户名。

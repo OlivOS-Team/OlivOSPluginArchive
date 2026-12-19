@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "namespace": "ExamplePlugin",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 123,
+  "forum_url": "https://forum.olivos.run/d/123",
+  "original_author": "你的署名",
+  "original_filename": "ExamplePlugin.opk",
+  "archived_at": "YYYY-MM-DD",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "opk_size": 1234,
+  "notes": ""
+}

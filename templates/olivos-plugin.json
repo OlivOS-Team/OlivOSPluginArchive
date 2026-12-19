@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "namespace": "ExamplePlugin",
+  "summary": "请在这里写 10 到 120 字的插件简介",
+  "description": "请在这里写你的插件说明、使用方式与原帖信息",
+  "category": "utility",
+  "tags": [],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/123",
+  "forum_url": "https://forum.olivos.run/d/123",
+  "maintainers": [
+    {
+      "name": "你的署名"
+    }
+  ],
+  "release": {
+    "asset_name": "ExamplePlugin.opk"
+  },
+  "dependencies": {},
+  "compatibility": {}
+}

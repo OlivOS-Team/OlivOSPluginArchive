@@ -1,0 +1,46 @@
+name: Validate Archive
+
+on:
+  pull_request:
+    paths:
+      - "plugins/**"
+      - "scripts/**"
+      - "templates/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "LICENSING.md"
+      - ".github/workflows/validate.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "plugins/**"
+      - "scripts/**"
+      - "templates/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "LICENSING.md"
+      - ".github/workflows/validate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive
+        uses: actions/checkout@v7
+      - name: Checkout market tools (schema and validators)
+        uses: actions/checkout@v7
+        with:
+          repository: OlivOS-Team/OlivOSPluginHub
+          ref: main
+          path: .market-tools
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Validate archive metadata
+        run: python scripts/validate_archive.py --all --market-root .market-tools

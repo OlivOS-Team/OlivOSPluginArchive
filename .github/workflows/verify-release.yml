@@ -1,0 +1,43 @@
+name: Verify Release
+
+on:
+  release:
+    types:
+      - published
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive
+        uses: actions/checkout@v7
+      - name: Checkout market tools (OPK scanner)
+        uses: actions/checkout@v7
+        with:
+          repository: OlivOS-Team/OlivOSPluginHub
+          ref: main
+          path: .market-tools
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Download release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          mkdir -p release-assets
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "*.opk" --dir release-assets
+      - name: Verify release asset
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          python scripts/verify_release.py \
+            --tag "$TAG" \
+            --asset-dir release-assets \
+            --market-root .market-tools
