@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAwws",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 852,
+  "forum_url": "https://forum.olivos.run/d/852",
+  "original_author": "Poothser",
+  "original_filename": "gawws.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "8030e910b56fab4084fbb9baac5d9616ac1b2ad8bc4d9d8ad93cf8706d9e228f",
+  "opk_size": 1452,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAwws.opk），内容未修改。",
+  "compat_mode": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "ChefChatAI",
+  "version": "1.18.4",
+  "svn": 58,
+  "forum_topic_id": 916,
+  "forum_url": "https://forum.olivos.run/d/916",
+  "original_author": "jojodao",
+  "original_filename": "chefchatai.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "f2de9d3686c69757b3e7950e9ee77fb88dbd34f36b6a11939b8ae780cb5327f9",
+  "opk_size": 925216,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

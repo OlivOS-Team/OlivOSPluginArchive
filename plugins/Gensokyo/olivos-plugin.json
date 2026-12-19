@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "namespace": "Gensokyo",
+  "summary": "移植自开源项目的幻想乡文字冒险小游戏插件。",
+  "description": "移植自开源项目的幻想乡文字冒险小游戏插件。\n\n原论坛发布帖：https://forum.olivos.run/d/935（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "entertainment",
+  "tags": [
+    "游戏",
+    "移植"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/935",
+  "forum_url": "https://forum.olivos.run/d/935",
+  "maintainers": [
+    {
+      "name": "Poothser"
+    }
+  ],
+  "release": {
+    "asset_name": "Gensokyo.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 190
+  }
+}

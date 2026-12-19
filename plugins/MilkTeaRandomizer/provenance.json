@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "MilkTeaRandomizer",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 929,
+  "forum_url": "https://forum.olivos.run/d/929",
+  "original_author": "singenihtmare",
+  "original_filename": "milktearandomizer.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "7ef141193c4aaa5a1a7cf2f4365e86bebea5a14a2f256cf6d64618ac0ae30050",
+  "opk_size": 9092,
+  "notes": "原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}

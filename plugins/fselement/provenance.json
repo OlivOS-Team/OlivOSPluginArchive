@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "fselement",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 534,
+  "forum_url": "https://forum.olivos.run/d/534",
+  "original_author": "samle",
+  "original_filename": "element.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "9f81e44dc247f93f27e08a0e93d5b94c349987539b68a20ec84ca9e7bf6f1193",
+  "opk_size": 3958,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_element.opk），内容未修改。",
+  "compat_mode": false
+}

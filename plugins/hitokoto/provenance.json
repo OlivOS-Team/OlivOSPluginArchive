@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "hitokoto",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 348,
+  "forum_url": "https://forum.olivos.run/d/348",
+  "original_author": "anyono",
+  "original_filename": "hitokoto.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "e1f7ab97d0c720952e3b2c846612f485c6781a121271d4fcb6efb59861e67088",
+  "opk_size": 1193,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_hitokoto.opk），内容未修改。",
+  "compat_mode": true
+}

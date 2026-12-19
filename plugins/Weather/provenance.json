@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Weather",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 156,
+  "forum_url": "https://forum.olivos.run/d/156",
+  "original_author": "zyjm",
+  "original_filename": "weather.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "88777b0b1552ed69e305560a02cea339e066c83d1a1baeb4b32cc96252a630ed",
+  "opk_size": 2958,
+  "notes": "从论坛附件中提取的 OPK（内层路径：Weather.opk），内容未修改。",
+  "compat_mode": true
+}

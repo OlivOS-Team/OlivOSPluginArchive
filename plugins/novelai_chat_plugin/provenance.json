@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "novelai_chat_plugin",
+  "version": "2.2.0",
+  "svn": 1,
+  "forum_topic_id": 899,
+  "forum_url": "https://forum.olivos.run/d/899",
+  "original_author": "shengshileihen2",
+  "original_filename": "novelai-chat-plugin.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "170f2e2aaf778487ae6110524cef9612022de5bb3ece49fd8d3e03be5ad54325",
+  "opk_size": 47701,
+  "notes": "使用回复 #6 的最新 OPK；原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}

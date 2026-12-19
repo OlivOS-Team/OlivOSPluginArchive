@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "demon",
+  "version": "0.0.1",
+  "svn": 1,
+  "forum_topic_id": 611,
+  "forum_url": "https://forum.olivos.run/d/611",
+  "original_author": "1852809867",
+  "original_filename": "2c9b131a-bc75-4bbb-89df-7640980b4121.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "f29aee017a9beb9994ade7fc1566ac282f720d7c181d888159a8d3ce5beb970d",
+  "opk_size": 4057,
+  "notes": "从论坛附件中提取的 OPK（内层路径：demon.opk），内容未修改。",
+  "compat_mode": false
+}

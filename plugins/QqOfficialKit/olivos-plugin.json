@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "QqOfficialKit",
+  "summary": "将 OlivaDice 帮助改为 Markdown 面板与按钮的 QQ 官方机器人适配插件。",
+  "description": "将 OlivaDice 帮助改为 Markdown 面板与按钮的 QQ 官方机器人适配插件。\n\n原论坛发布帖：https://forum.olivos.run/d/942（作者：koishi）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "qq官方"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/942",
+  "forum_url": "https://forum.olivos.run/d/942",
+  "maintainers": [
+    {
+      "name": "koishi"
+    }
+  ],
+  "release": {
+    "asset_name": "QqOfficialKit.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 190
+  }
+}

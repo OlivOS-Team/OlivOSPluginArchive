@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DriftBottle",
+  "version": "1",
+  "svn": 1,
+  "forum_topic_id": 153,
+  "forum_url": "https://forum.olivos.run/d/153",
+  "original_author": "Lirvis",
+  "original_filename": "driftbottle.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "a2206af4dc674f98bf0a81f7052c6fcb442788db99ad2effc47ccc687508ebf7",
+  "opk_size": 2566,
+  "notes": "从论坛附件中提取的 OPK（内层路径：DriftBottle.opk），内容未修改。",
+  "compat_mode": false
+}

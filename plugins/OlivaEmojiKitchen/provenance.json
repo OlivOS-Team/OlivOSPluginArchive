@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivaEmojiKitchen",
+  "version": "0.3.1",
+  "svn": 13,
+  "forum_topic_id": 43,
+  "forum_url": "https://forum.olivos.run/d/43",
+  "original_author": "BenzenPenxil",
+  "original_filename": "olivaemojikitchen.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "7fa800f4ff9dd6997fa47548d8cb48c21b1ae1ad912bc496b0796f80a467bd01",
+  "opk_size": 11396,
+  "notes": "使用回复 #10 的最新 OPK；原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

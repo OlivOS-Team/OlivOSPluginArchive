@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DouDiZhu",
+  "version": "1.1.1",
+  "svn": 1,
+  "forum_topic_id": 577,
+  "forum_url": "https://forum.olivos.run/d/577",
+  "original_author": "pine",
+  "original_filename": "doudizhu-v111.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "a1349f3f0938fee1db0a8d568f97c3f16d6c6e15525e6cb6d9b6940873d4a650",
+  "opk_size": 12199,
+  "notes": "从论坛附件中提取的 OPK（内层路径：02_doudizhu-v111.opk），内容未修改。",
+  "compat_mode": false
+}

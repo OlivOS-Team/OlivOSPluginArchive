@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OvOAutoMsg",
+  "version": "1.1",
+  "svn": 2,
+  "forum_topic_id": 148,
+  "forum_url": "https://forum.olivos.run/d/148",
+  "original_author": "Lirvis",
+  "original_filename": "ovoautomsg.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "2c1de5488c6359e7dda46d13ba5170ced490a3f2d0b8d25ac5b760c49d03405f",
+  "opk_size": 2141,
+  "notes": "从论坛附件中提取的 OPK（内层路径：OvOAutoMsg.opk），内容未修改。",
+  "compat_mode": false
+}

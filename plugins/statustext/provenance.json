@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "statustext",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 397,
+  "forum_url": "https://forum.olivos.run/d/397",
+  "original_author": "zyjm",
+  "original_filename": "statustext.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "9d6d17f04cf8f43f58fc91a7069eb3df3139d21fa1fcd1f0651eb1898734a8a9",
+  "opk_size": 1642,
+  "notes": "从论坛附件中提取的 OPK（内层路径：statustext.opk），内容未修改。",
+  "compat_mode": true
+}

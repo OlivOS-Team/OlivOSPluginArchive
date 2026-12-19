@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "MilkTeaRandomizer",
+  "summary": "随机选择奶茶饮品的 OlivOS 娱乐插件。",
+  "description": "随机选择奶茶饮品的 OlivOS 娱乐插件。\n\n原论坛发布帖：https://forum.olivos.run/d/929（作者：水桥帕露西）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "entertainment",
+  "tags": [
+    "娱乐"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/929",
+  "forum_url": "https://forum.olivos.run/d/929",
+  "maintainers": [
+    {
+      "name": "singenihtmare"
+    }
+  ],
+  "release": {
+    "asset_name": "MilkTeaRandomizer.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 190
+  }
+}

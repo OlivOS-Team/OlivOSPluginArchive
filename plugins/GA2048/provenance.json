@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GA2048",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 894,
+  "forum_url": "https://forum.olivos.run/d/894",
+  "original_author": "Poothser",
+  "original_filename": "ga2048.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "5d969af5bf4d678c49ff4095485b54edd83ae351519e2a3f10b6b4a608f9b340",
+  "opk_size": 5162,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GA2048.opk），内容未修改。",
+  "compat_mode": true
+}

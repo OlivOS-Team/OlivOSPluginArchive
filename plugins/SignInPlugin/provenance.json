@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "SignInPlugin",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 666,
+  "forum_url": "https://forum.olivos.run/d/666",
+  "original_author": "Yoru",
+  "original_filename": "signinplugin.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "2e4e296a6b62585dfb956f2e8b5dff607cc0c568e50d7c70fb6207659aa5c3ed",
+  "opk_size": 2758,
+  "notes": "从论坛附件中提取的 OPK（内层路径：SignInPlugin.opk），内容未修改。",
+  "compat_mode": true
+}

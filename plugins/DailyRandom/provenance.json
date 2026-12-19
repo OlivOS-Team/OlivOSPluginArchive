@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DailyRandom",
+  "version": "0.6.1",
+  "svn": 23,
+  "forum_topic_id": 905,
+  "forum_url": "https://forum.olivos.run/d/905",
+  "original_author": "xiali_baixue",
+  "original_filename": "dailyrandom.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "454aa5363d6f36a9ba49d2c5d5d94499971f53e9a5c9d57e22e20c05ce00f15a",
+  "opk_size": 45540,
+  "notes": "使用回复 #7 的最新 OPK；原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "ChatGPT",
+  "version": "2.0.0",
+  "svn": 1,
+  "forum_topic_id": 620,
+  "forum_url": "https://forum.olivos.run/d/620",
+  "original_author": "Mance",
+  "original_filename": "chatgpt.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "3e54205f9901b9a26a4cd9124e4d043ab698e034d8003c2089d7352ae189e55a",
+  "opk_size": 2398,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_chatgpt.opk），内容未修改。",
+  "compat_mode": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAportscan",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 862,
+  "forum_url": "https://forum.olivos.run/d/862",
+  "original_author": "Poothser",
+  "original_filename": "gaportscan.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "25b2125b87f9add2809a97daebfa3898b2f2e6a2dc45c0d8895ae3ee83058eab",
+  "opk_size": 3300,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAportscan.opk），内容未修改。",
+  "compat_mode": true
+}

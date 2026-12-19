@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "Reply",
+  "summary": "Reply插件（OlivOS 插件）",
+  "description": "Reply插件（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/40（作者：AmberKeter）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/40",
+  "forum_url": "https://forum.olivos.run/d/40",
+  "maintainers": [
+    {
+      "name": "AmberKeter"
+    }
+  ],
+  "release": {
+    "asset_name": "Reply.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 95
+  }
+}

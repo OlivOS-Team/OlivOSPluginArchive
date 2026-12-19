@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Favor_ninelamp",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 243,
+  "forum_url": "https://forum.olivos.run/d/243",
+  "original_author": "NineLamp",
+  "original_filename": "2023424433.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "1dd94dc6972e16d4ca1f774140f285355dbf4dbcd0b0dfcabf7b4ec58333cd1d",
+  "opk_size": 30091,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

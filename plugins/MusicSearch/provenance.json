@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "MusicSearch",
+  "version": "0.2.2",
+  "svn": 4,
+  "forum_topic_id": 906,
+  "forum_url": "https://forum.olivos.run/d/906",
+  "original_author": "xiali_baixue",
+  "original_filename": "musicsearch.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "6c580e993d8122c82aa36fc035c92801491a1c4b5fd23380672a09898e649602",
+  "opk_size": 31283,
+  "notes": "使用回复 #22 的最新 OPK；原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}

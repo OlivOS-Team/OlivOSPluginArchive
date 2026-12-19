@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "三角洲数据查询",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 867,
+  "forum_url": "https://forum.olivos.run/d/867",
+  "original_author": "sankrea",
+  "original_filename": "deltaforce.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "6b0d2a68c37eac85d597e82cc9b38f3fffe153076f78303e887ee04a6bd023f1",
+  "opk_size": 2341,
+  "notes": "原 OPK svn 为字符串 '0.0.1'，按整数部分记为 0；使用回复 #5 的最新 OPK；从论坛附件提取 OPK（内层：02_post5_deltaforce.opk）。",
+  "compat_mode": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "ArknightsDraw",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 106,
+  "forum_url": "https://forum.olivos.run/d/106",
+  "original_author": "baigugu",
+  "original_filename": "arknightsdraw.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "f9b0d643fa702add1210936b4962cd7c54a9ebdb1c178f8eb9187c983c56f26b",
+  "opk_size": 2270,
+  "notes": "从论坛附件中提取的 OPK（内层路径：ArknightsDraw.opk），内容未修改。",
+  "compat_mode": true
+}

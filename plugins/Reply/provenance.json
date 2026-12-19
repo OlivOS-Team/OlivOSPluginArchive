@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Reply",
+  "version": "0",
+  "svn": 3,
+  "forum_topic_id": 40,
+  "forum_url": "https://forum.olivos.run/d/40",
+  "original_author": "AmberKeter",
+  "original_filename": "reply.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "52298fcce6f039fb19883b45fa7e038f8946d7671dc723a90008934c7981d468",
+  "opk_size": 4319,
+  "notes": "从论坛附件中提取的 OPK（内层路径：Reply.opk），内容未修改。",
+  "compat_mode": true
+}

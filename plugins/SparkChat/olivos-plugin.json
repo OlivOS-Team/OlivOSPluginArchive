@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "SparkChat",
+  "summary": "接入星火大模型实现 AI 对话的 OlivOS 插件。",
+  "description": "接入星火大模型实现 AI 对话的 OlivOS 插件。\n\n原论坛发布帖：https://forum.olivos.run/d/890（作者：xiali_baixue）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "ai"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/890",
+  "forum_url": "https://forum.olivos.run/d/890",
+  "maintainers": [
+    {
+      "name": "xiali_baixue"
+    }
+  ],
+  "release": {
+    "asset_name": "SparkChat.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 190
+  }
+}

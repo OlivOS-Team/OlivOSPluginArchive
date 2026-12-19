@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "AloneAgainsttheFlames",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 85,
+  "forum_url": "https://forum.olivos.run/d/85",
+  "original_author": "zyjm",
+  "original_filename": "aloneagainsttheflames.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "eabbb1ecfb897c062d974a826619f78fbe41f4c3f08e9f5e83ef9f9bf01310c3",
+  "opk_size": 66892,
+  "notes": "原 OPK 缺失 author，按 OlivOS 默认 N/A 处理；从论坛附件提取 OPK（内层：AloneAgainsttheFlames.opk）。",
+  "compat_mode": true
+}

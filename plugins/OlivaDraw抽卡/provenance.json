@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivaDraw抽卡",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 64,
+  "forum_url": "https://forum.olivos.run/d/64",
+  "original_author": "Fitz161",
+  "original_filename": "olivadraw.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "66fbc86cfd6a0e3e6e7aa635296628efb8173e2b69ca403ad3377c13df895e51",
+  "opk_size": 3153,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

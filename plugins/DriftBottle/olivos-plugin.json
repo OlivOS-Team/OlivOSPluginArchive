@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "DriftBottle",
+  "summary": "DriftBottle - 简易漂流瓶 插件",
+  "description": "DriftBottle - 简易漂流瓶 插件\n\n原论坛发布帖：https://forum.olivos.run/d/153（作者：Lirvis）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/153",
+  "forum_url": "https://forum.olivos.run/d/153",
+  "maintainers": [
+    {
+      "name": "Lirvis"
+    }
+  ],
+  "release": {
+    "asset_name": "DriftBottle.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 101
+  }
+}

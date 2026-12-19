@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "GAdf",
+  "summary": "三角洲行动特勤处状态查询插件",
+  "description": "三角洲行动特勤处状态查询插件\n\n原论坛发布帖：https://forum.olivos.run/d/857（作者：妙法莲华白兰菩萨）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "trpg",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/857",
+  "forum_url": "https://forum.olivos.run/d/857",
+  "maintainers": [
+    {
+      "name": "Poothser"
+    }
+  ],
+  "release": {
+    "asset_name": "GAdf.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DeepSeekLogSummary",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 923,
+  "forum_url": "https://forum.olivos.run/d/923",
+  "original_author": "2332239652",
+  "original_filename": "deepseeklogsummary.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "compat_mode": false,
+  "original_license": "NOASSERTION",
+  "opk_sha256": "be93ebd0c63ce15d96cda21ca451fd1e09ae897c5e9b5ac976bf495cbbf8f5b9",
+  "opk_size": 8494,
+  "notes": "原论坛附件内的 OPK 为套娃打包（app.json 位于 DeepSeekLogSummary/ 目录，内层路径：DeepSeekLogSummary.opk）；已扁平化重打包，移除外层目录，未修改 app.json/main.py 等文件内容，并清理 __pycache__/。原始内层 OPK SHA-256：2b5ef0ee24df17520481b16ad63b929749aac104b48a3999bac57baaa7837d90。"
+}

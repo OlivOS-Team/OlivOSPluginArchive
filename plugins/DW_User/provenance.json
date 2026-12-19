@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DW_User",
+  "version": "0",
+  "svn": 3,
+  "forum_topic_id": 50,
+  "forum_url": "https://forum.olivos.run/d/50",
+  "original_author": "AmberKeter",
+  "original_filename": "user.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "c9ae1b319a979432b9e0b7dac9c04bfa25c1dd0bde76459629dc2dcabaf79cb0",
+  "opk_size": 4091,
+  "notes": "从论坛附件中提取的 OPK（内层路径：User.opk），内容未修改。",
+  "compat_mode": true
+}

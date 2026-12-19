@@ -24,7 +24,7 @@ from validate_archive import (  # noqa: E402
     validate_plugin,
 )
 
-TAG_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*)-v(.+)$")
+TAG_RE = re.compile(r"^([^\W\d]\w*)-v(.+)$")
 
 
 def sha256_file(path: Path) -> str:
@@ -136,6 +136,7 @@ def main(argv: list[str] | None = None) -> int:
                     expected_namespace=ns,
                     require_exact_filename=True,
                     dependency_namespaces=_dependency_namespaces(manifest),
+                    compat_mode=provenance.get("compat_mode") is True,
                 )
                 for err in report.get("errors") or []:
                     errors.append(f"OPK 扫描: {err}")

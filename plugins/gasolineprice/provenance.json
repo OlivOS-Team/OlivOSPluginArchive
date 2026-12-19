@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "gasolineprice",
+  "version": "0.0.1",
+  "svn": 0,
+  "forum_topic_id": 58,
+  "forum_url": "https://forum.olivos.run/d/58",
+  "original_author": "zyjm",
+  "original_filename": "gasolineprice.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "bd47418a6661736eeb9b78e5556cf1eebfee9f85ba96589ee62e70c2dffe4fef",
+  "opk_size": 2039,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

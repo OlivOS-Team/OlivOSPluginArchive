@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "SparkChat",
+  "version": "0.1.0",
+  "svn": 1,
+  "forum_topic_id": 890,
+  "forum_url": "https://forum.olivos.run/d/890",
+  "original_author": "xiali_baixue",
+  "original_filename": "sparkchat.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "4577b5d56af4043a92c90ec46d3e14565c2c37c884088b83551986f602cc28ab",
+  "opk_size": 8893,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

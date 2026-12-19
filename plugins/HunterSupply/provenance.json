@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "HunterSupply",
+  "version": "1.17.12",
+  "svn": 42,
+  "forum_topic_id": 952,
+  "forum_url": "https://forum.olivos.run/d/952",
+  "original_author": "2332239652",
+  "original_filename": "huntersupply-11712.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "8967c02f98b3e9303bdd3bcd92adb578665727ade70d130f6a43bec0ce538c04",
+  "opk_size": 91734,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

@@ -17,7 +17,8 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-NAMESPACE_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
+NAMESPACE_RE = re.compile(r"^[^\W\d]\w*$")
+NAMESPACE_STRICT_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 LICENSE_RE = re.compile(r"^[A-Za-z0-9.+\-]+$")
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -54,6 +55,7 @@ PROVENANCE_REQUIRED = {
     "opk_size",
 }
 PROVENANCE_ALLOWED = PROVENANCE_REQUIRED | {
+    "compat_mode",
     "authorization",
     "authorization_evidence",
     "claimed_by",
@@ -185,6 +187,9 @@ def _validate_provenance(data: dict[str, Any], ns: str, manifest: dict[str, Any]
         errors.append(
             f"provenance archive_basis 必须是 {sorted(ARCHIVE_BASES)} 之一"
         )
+    compat_mode = data.get("compat_mode")
+    if compat_mode is not None and not isinstance(compat_mode, bool):
+        errors.append("provenance compat_mode 必须是布尔值")
     claim_status = data.get("claim_status")
     if claim_status not in CLAIM_STATUSES:
         errors.append(
@@ -260,8 +265,6 @@ def _validate_provenance(data: dict[str, Any], ns: str, manifest: dict[str, Any]
 def validate_plugin(plugin_dir: Path, market_root: Path | None = None) -> list[str]:
     errors: list[str] = []
     ns = plugin_dir.name
-    if not NAMESPACE_RE.match(ns) or len(ns) > 128:
-        errors.append(f"目录名不是合法 namespace: {ns!r}")
 
     if not plugin_dir.is_dir():
         return [f"插件目录不存在: {plugin_dir}"]
@@ -302,6 +305,13 @@ def validate_plugin(plugin_dir: Path, market_root: Path | None = None) -> list[s
                 provenance = loaded
         except ValueError as exc:
             errors.append(str(exc))
+
+    compat_mode = isinstance(provenance, dict) and provenance.get("compat_mode") is True
+    ns_pattern = NAMESPACE_RE if compat_mode else NAMESPACE_STRICT_RE
+    if not ns_pattern.match(ns) or len(ns) > 128:
+        errors.append(
+            f"目录名不是合法 namespace（非 ASCII 需在 provenance 设置 compat_mode: true）: {ns!r}"
+        )
 
     if manifest is not None:
         if market_root is not None:

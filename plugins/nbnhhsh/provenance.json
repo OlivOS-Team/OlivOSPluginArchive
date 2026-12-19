@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "nbnhhsh",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 146,
+  "forum_url": "https://forum.olivos.run/d/146",
+  "original_author": "zyjm",
+  "original_filename": "nbnhhsh.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "799b2a7c0154154a4d1b80fe5ede0025f262423ec51f19af0cd6bd31504b8a78",
+  "opk_size": 1467,
+  "notes": "从论坛附件中提取的 OPK（内层路径：nbnhhsh.opk），内容未修改。",
+  "compat_mode": true
+}

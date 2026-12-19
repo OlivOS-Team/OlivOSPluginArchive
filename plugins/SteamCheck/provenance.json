@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "SteamCheck",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 44,
+  "forum_url": "https://forum.olivos.run/d/44",
+  "original_author": "HideUsSaveUs",
+  "original_filename": "steamcheck.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "c98752a49da743320d737061a8ee2aaa3c3721bfcbc0f55fa42a90c55191eda0",
+  "opk_size": 5085,
+  "notes": "从论坛附件中提取的 OPK（内层路径：SteamCheck.opk），内容未修改。",
+  "compat_mode": false
+}

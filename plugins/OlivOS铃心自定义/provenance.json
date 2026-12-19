@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivOS铃心自定义",
+  "version": "3.4.1",
+  "svn": 7,
+  "forum_topic_id": 608,
+  "forum_url": "https://forum.olivos.run/d/608",
+  "original_author": "Mance",
+  "original_filename": "olivos.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "127c7ce51fcc71b0728a4e87767988d7e4a736ba7abd0a52ca3310b4978bd453",
+  "opk_size": 4606487,
+  "notes": "使用回复 #2 的最新 OPK；从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

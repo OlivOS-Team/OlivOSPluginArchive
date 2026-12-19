@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "FuRuleCheck",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 859,
+  "forum_url": "https://forum.olivos.run/d/859",
+  "original_author": "GhostFox9102",
+  "original_filename": "650d1e9b-1c4f-42a7-9d36-9ef1495c4614.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "2d1846716b973c9221d3a9fc93848ffdc2d704fc796af03010009bacdfebe3d0",
+  "opk_size": 3713,
+  "notes": "从论坛附件中提取的 OPK（内层路径：FuRuleCheck.opk），内容未修改。",
+  "compat_mode": true
+}

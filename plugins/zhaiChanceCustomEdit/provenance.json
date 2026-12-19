@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiChanceCustomEdit",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 423,
+  "forum_url": "https://forum.olivos.run/d/423",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhaichancecustomedit.rar",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "28ae7ba83ffea68fd5368ab5730338aac9dafd109f7b8e009438e644b5e2154f",
+  "opk_size": 4053,
+  "notes": "从论坛 RAR/7Z 附件 zhaichancecustomedit.rar 中提取的 OPK（内层：zhaiChanceCustomEdit.opk），内容未修改。",
+  "compat_mode": false
+}

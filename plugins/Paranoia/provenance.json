@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Paranoia",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 196,
+  "forum_url": "https://forum.olivos.run/d/196",
+  "original_author": "zyjm",
+  "original_filename": "paranoia.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "daf1253a0c975a3148399ef550d8f2d73169bdd786b7231319fb2a32ff580fb9",
+  "opk_size": 9818,
+  "notes": "从论坛附件中提取的 OPK（内层路径：Paranoia.opk），内容未修改。",
+  "compat_mode": true
+}

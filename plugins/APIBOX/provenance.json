@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "APIBOX",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 465,
+  "forum_url": "https://forum.olivos.run/d/465",
+  "original_author": "zyjm",
+  "original_filename": "apibox.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "452d37719a1b39ae5686e4ae9393b8ca7d37e84921acf0083a1b39176112d992",
+  "opk_size": 1532,
+  "notes": "从论坛附件中提取的 OPK（内层路径：APIBOX.opk），内容未修改。",
+  "compat_mode": false
+}

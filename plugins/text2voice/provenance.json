@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "text2voice",
+  "version": "0",
+  "svn": 2,
+  "forum_topic_id": 259,
+  "forum_url": "https://forum.olivos.run/d/259",
+  "original_author": "zyjm",
+  "original_filename": "text2voice.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "24a0f3f2baa061de166d94113ba1cd6def88407329b8f484f945ae3d3caed4b6",
+  "opk_size": 1220,
+  "notes": "从论坛 ZIP 包内部提取的扁平 OPK 压缩包（重命名为 .opk，内容未修改）。",
+  "compat_mode": true
+}

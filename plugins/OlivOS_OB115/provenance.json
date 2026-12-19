@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivOS_OB115",
+  "version": "0.0.2",
+  "svn": 2,
+  "forum_topic_id": 281,
+  "forum_url": "https://forum.olivos.run/d/281",
+  "original_author": "super1207",
+  "original_filename": "olivos-ob115.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "6641491fc2c4eaaa90ab2cf976b1050fd02867d89de8e6ec1b5992a2e4a616eb",
+  "opk_size": 7711,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_olivos-ob115.opk），内容未修改。",
+  "compat_mode": false
+}

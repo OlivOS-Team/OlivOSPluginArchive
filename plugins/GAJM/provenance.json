@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAJM",
+  "version": "1.10.0",
+  "svn": 43,
+  "forum_topic_id": 883,
+  "forum_url": "https://forum.olivos.run/d/883",
+  "original_author": "Poothser",
+  "original_filename": "gajm.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "compat_mode": false,
+  "original_license": "NOASSERTION",
+  "opk_sha256": "43910f5d1716beb8d2254195c4675a500b75aea06a7ed416458692a847809f20",
+  "opk_size": 5502838,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。"
+}

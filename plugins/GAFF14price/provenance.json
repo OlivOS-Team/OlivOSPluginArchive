@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAFF14price",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 895,
+  "forum_url": "https://forum.olivos.run/d/895",
+  "original_author": "Poothser",
+  "original_filename": "gaff14price.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "fdae3165c24ed7bff17c07870a67e94ff44ea34315509ab41b57969d31ac154c",
+  "opk_size": 5773,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAFF14price.opk），内容未修改。",
+  "compat_mode": true
+}

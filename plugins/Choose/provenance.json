@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Choose",
+  "version": "0",
+  "svn": 3,
+  "forum_topic_id": 316,
+  "forum_url": "https://forum.olivos.run/d/316",
+  "original_author": "Darksea",
+  "original_filename": "choose.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "dda37e6b1a7baeedaaac71e60d5caa73ca21428b887a4a64b234fb3cc29d2fda",
+  "opk_size": 1042,
+  "notes": "从论坛附件中提取的 OPK（内层路径：Choose.opk），内容未修改。",
+  "compat_mode": true
+}

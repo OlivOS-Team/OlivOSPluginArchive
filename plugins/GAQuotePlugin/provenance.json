@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAQuotePlugin",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 839,
+  "forum_url": "https://forum.olivos.run/d/839",
+  "original_author": "Poothser",
+  "original_filename": "gaquoteplugin.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "ae3304aac529b26e9853b2fbe775d2204eee277b1332d7687359bef9ee71084d",
+  "opk_size": 1785,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAQuotePlugin.opk），内容未修改。",
+  "compat_mode": true
+}

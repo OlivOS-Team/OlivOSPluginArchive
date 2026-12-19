@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "DailyRandom",
+  "summary": "支持自定义牌堆、分群开关与 WebUI 配置的每日随机抽取插件。",
+  "description": "支持自定义牌堆、分群开关与 WebUI 配置的每日随机抽取插件。\n\n原论坛发布帖：https://forum.olivos.run/d/905（作者：xiali_baixue）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "entertainment",
+  "tags": [
+    "娱乐"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/905",
+  "forum_url": "https://forum.olivos.run/d/905",
+  "maintainers": [
+    {
+      "name": "xiali_baixue"
+    }
+  ],
+  "release": {
+    "asset_name": "DailyRandom.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 190
+  }
+}

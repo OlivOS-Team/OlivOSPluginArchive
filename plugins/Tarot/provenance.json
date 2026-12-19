@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Tarot",
+  "version": "2.0.0",
+  "svn": 22,
+  "forum_topic_id": 547,
+  "forum_url": "https://forum.olivos.run/d/547",
+  "original_author": "xiaonanjue",
+  "original_filename": "tarot.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "compat_mode": true,
+  "original_license": "NOASSERTION",
+  "opk_sha256": "c9215a49244aeda4f52c8cbe8bfee629d53df09be89d5e862c23cfd702388c52",
+  "opk_size": 30536,
+  "notes": "原 OPK 为原样归档；因含 macOS 元数据目录 __MACOSX/，使用兼容模式忽略该目录与 data/.DS_Store，未修改 OPK 字节。"
+}

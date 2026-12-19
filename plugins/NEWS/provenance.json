@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "NEWS",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 57,
+  "forum_url": "https://forum.olivos.run/d/57",
+  "original_author": "zyjm",
+  "original_filename": "news.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "f0b68caf4023b8f824b1805063f5e898f7a574afaa056c53f18a1ea251b6309a",
+  "opk_size": 852,
+  "notes": "原 OPK 缺失 author，按 OlivOS 默认 N/A 处理；从论坛附件提取 OPK（内层：01_news.opk）。",
+  "compat_mode": true
+}

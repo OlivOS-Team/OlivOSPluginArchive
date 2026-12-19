@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "initialSort",
+  "summary": "简陋剑世界掷骰（OlivOS 插件）",
+  "description": "简陋剑世界掷骰（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/506（作者：Xingyi）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "trpg",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/506",
+  "forum_url": "https://forum.olivos.run/d/506",
+  "maintainers": [
+    {
+      "name": "Xingyi"
+    }
+  ],
+  "release": {
+    "asset_name": "initialSort.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

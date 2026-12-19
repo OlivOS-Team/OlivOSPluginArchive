@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiTime",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 360,
+  "forum_url": "https://forum.olivos.run/d/360",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhaitime-v100.rar",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "7a67d697f89aea3ac7166d91b640db8da99974d1c588a87adb7d55d5b8ea311b",
+  "opk_size": 3465,
+  "notes": "从论坛 RAR/7Z 附件 zhaitime-v100.rar 中提取的 OPK（内层：zhaiTime.opk），内容未修改。",
+  "compat_mode": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivOS好感度查询",
+  "summary": "群好感度查询插件（OlivOS好感度查询），支持好感度数据查询与管理。",
+  "description": "群好感度查询插件（OlivOS好感度查询），支持好感度数据查询与管理。\n\n原论坛发布帖：https://forum.olivos.run/d/242（作者：super1207）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/242",
+  "forum_url": "https://forum.olivos.run/d/242",
+  "maintainers": [
+    {
+      "name": "super1207"
+    }
+  ],
+  "release": {
+    "asset_name": "OlivOS好感度查询.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

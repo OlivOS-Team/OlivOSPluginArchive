@@ -48,12 +48,13 @@ plugins/
    - 如填写 `icon` / `screenshots`，请使用绝对 HTTPS URL。
 3. 填写 `provenance.json` 时注意：
    - 如果你在论坛上传的附件本身是 `.opk`，直接使用原文件；如果附件是 ZIP 包，请解出其中唯一的 `.opk`（OPK 根目录应有 `app.json`），**不要修改 OPK 字节**；Release 只上传该 `.opk` 为 `<namespace>.opk`，外层 ZIP 不上传；`original_filename` 记录论坛原始附件名（`.zip` 或 `.opk`），`opk_sha256` / `opk_size` 对应取出的 OPK 文件；
-   - `version`、`svn` 必须与 OPK 内 `app.json` 一致；
+   - `version`、`svn` 必须与 OPK 内 `app.json` 一致；若 `app.json` 未提供这两个字段，按 OlivOS 运行时默认值填写 `version: "0"`、`svn: 0`；`svn` 写成小数（如 `1.1`）或数字字符串（如 `"0.0.1"`）时按整数部分取整；`compatible_svn` 缺失时按默认值 `0` 记录；`author` 缺失时按默认值 `N/A` 处理，不影响加载，市场展示回退到 manifest 的 `maintainers`（论坛账号）；
    - `forum_topic_id` 是原论坛帖数字 ID，且与 `forum_url` 一致；
-   - `original_author` 填你的署名；
+   - `original_author` 填你的论坛账号（username）；没有论坛账号时填显示名；
    - `original_license` 与 `olivos-plugin.json` 的 `license` 一致；
    - `archive_basis` 填 `forum_mirror`（论坛延伸归档，默认）或 `author_authorized` / `author_claimed`（作者主动授权/认领）；
    - `claim_status` 填 `unclaimed` 或 `claimed`；填 `claimed` 时必须同时填写 `claimed_by` 与 `claimed_at`；
+   - `compat_mode`（可选布尔值，默认 `false`）：仅当旧插件依赖兼容策略（缺失 `version`/`svn`/`author`/`compatible_svn`、`svn` 小数/数字字符串、Unicode `namespace`、含 `__MACOSX/` 等 macOS 元数据）时填写 `true`；正常新插件保持 `false` 或省略；
    - `opk_sha256`、`opk_size` 必须与实际 OPK 文件一致（可用 `sha256sum` 或 PowerShell `Get-FileHash` 计算）；
    - 各字段详细说明见 [templates/README.md](templates/README.md)。
 4. **不要**把 OPK、压缩包或源码提交到本仓库；OPK 只通过 GitHub Release 发布；

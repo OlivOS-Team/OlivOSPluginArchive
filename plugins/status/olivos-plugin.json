@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "status",
+  "summary": "服务器运行状态查看(图片版）",
+  "description": "服务器运行状态查看(图片版）\n\n原论坛发布帖：https://forum.olivos.run/d/396（作者：zyjm）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "entertainment",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/396",
+  "forum_url": "https://forum.olivos.run/d/396",
+  "maintainers": [
+    {
+      "name": "zyjm"
+    }
+  ],
+  "release": {
+    "asset_name": "status.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

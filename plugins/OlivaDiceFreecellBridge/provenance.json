@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivaDiceFreecellBridge",
+  "version": "1.0.4",
+  "svn": 1,
+  "forum_topic_id": 934,
+  "forum_url": "https://forum.olivos.run/d/934",
+  "original_author": "Freecell",
+  "original_filename": "olivadicefreecellbridge-104.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "483cc4bba1630dc1a002a9aec3ed79068a4a66043e7a3ac36d8be851f7de9c5f",
+  "opk_size": 2551,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "spotify_controller_plugin",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 901,
+  "forum_url": "https://forum.olivos.run/d/901",
+  "original_author": "shengshileihen2",
+  "original_filename": "spotify-controller-plugin.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "af0a90542f91c5e73b86b57a114e77cce494ef23bf12deab87598a3cec80669b",
+  "opk_size": 6286,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "coderun",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 421,
+  "forum_url": "https://forum.olivos.run/d/421",
+  "original_author": "zyjm",
+  "original_filename": "coderun.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "d04e95e53e1ad3b194927e990128cf0e8efa66284789cdc25ddbf343337d3b8a",
+  "opk_size": 2230,
+  "notes": "从论坛附件中提取的 OPK（内层路径：coderun.opk），内容未修改。",
+  "compat_mode": true
+}

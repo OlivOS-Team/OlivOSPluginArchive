@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "homo",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 151,
+  "forum_url": "https://forum.olivos.run/d/151",
+  "original_author": "zyjm",
+  "original_filename": "homo.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "afe94ed8e86e2c5f122a9466663333d663a847cf5de0f89c7a714aace4c41eab",
+  "opk_size": 4337,
+  "notes": "从论坛附件中提取的 OPK（内层路径：homo.opk），内容未修改。",
+  "compat_mode": true
+}

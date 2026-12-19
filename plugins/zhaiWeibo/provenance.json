@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiWeibo",
+  "version": "1.0.1",
+  "svn": 2,
+  "forum_topic_id": 387,
+  "forum_url": "https://forum.olivos.run/d/387",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhaiweibo.rar",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "e0c39e55bcee80e6eb1421a18956fe38f986d63cdd8333e32d3280afa25011d8",
+  "opk_size": 1574,
+  "notes": "从论坛 RAR/7Z 附件 zhaiweibo.rar 中提取的 OPK（内层：zhaiWeibo.opk），内容未修改。",
+  "compat_mode": false
+}

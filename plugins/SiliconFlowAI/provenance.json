@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "SiliconFlowAI",
+  "version": "0.0.01",
+  "svn": 1,
+  "forum_topic_id": 910,
+  "forum_url": "https://forum.olivos.run/d/910",
+  "original_author": "makotsu",
+  "original_filename": "siliconflowai.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "3a4da7d04acb4628f1252f904a000054de81b878f34e92c44c0ff4cc552ea9c1",
+  "opk_size": 16646,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

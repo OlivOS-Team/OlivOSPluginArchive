@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "LeetcodeDailyProblem",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 111,
+  "forum_url": "https://forum.olivos.run/d/111",
+  "original_author": "Cute_CAT",
+  "original_filename": "leetcodedailyproblem.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "605903dbabb63a1d83c4d3f8630f9454a87d59dcbba7fcc05a84d0a06ca6dc62",
+  "opk_size": 19161,
+  "notes": "从论坛附件中提取的 OPK（内层路径：LeetcodeDailyProblem.opk），内容未修改。",
+  "compat_mode": true
+}

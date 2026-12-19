@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAexcel",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 841,
+  "forum_url": "https://forum.olivos.run/d/841",
+  "original_author": "Poothser",
+  "original_filename": "gaexcel.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "5fe67d967cf6f7d967e8a786b8e9f809cb1cd0d4bb9a9fc1c67e05ec542765a3",
+  "opk_size": 3101,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAexcel.opk），内容未修改。",
+  "compat_mode": true
+}

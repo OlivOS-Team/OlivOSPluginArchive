@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "initialSort",
+  "version": "1.0.4",
+  "svn": 94,
+  "forum_topic_id": 506,
+  "forum_url": "https://forum.olivos.run/d/506",
+  "original_author": "Xingyi",
+  "original_filename": "swlite.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "e05759f5488cac3966b496865308585313e55c4a64944c8b2d1ed79d6f0f930f",
+  "opk_size": 923,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_swlite.opk），内容未修改。",
+  "compat_mode": false
+}

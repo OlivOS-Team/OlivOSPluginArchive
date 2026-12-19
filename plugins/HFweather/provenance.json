@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "HFweather",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 402,
+  "forum_url": "https://forum.olivos.run/d/402",
+  "original_author": "zyjm",
+  "original_filename": "hfweather.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "2f49ab26b322602b6345e3b138ba2c0ff3fd3dfd9edd7b509c5280c2fc819c85",
+  "opk_size": 2498,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

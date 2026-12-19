@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "图片记录",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 684,
+  "forum_url": "https://forum.olivos.run/d/684",
+  "original_author": "sankrea",
+  "original_filename": "image-record.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "239ef3d277530f474d383cb873207461a73b493fd10a8ec6eeb968c0e050b25e",
+  "opk_size": 2390,
+  "notes": "原 OPK svn 为字符串 '0.0.1'，按整数部分记为 0；从论坛附件提取 OPK（内层：01_image-record.opk）。",
+  "compat_mode": true
+}

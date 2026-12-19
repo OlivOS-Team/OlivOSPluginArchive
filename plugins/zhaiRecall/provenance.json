@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiRecall",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 376,
+  "forum_url": "https://forum.olivos.run/d/376",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhairecall.rar",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "74634e1baa90a660964ec805fca35fefc2026e214e2d750fe30e077eb17a642d",
+  "opk_size": 971,
+  "notes": "从论坛 RAR/7Z 附件 zhairecall.rar 中提取的 OPK（内层：zhaiRecall.opk），内容未修改。",
+  "compat_mode": false
+}

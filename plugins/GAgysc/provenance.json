@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAgysc",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 843,
+  "forum_url": "https://forum.olivos.run/d/843",
+  "original_author": "Poothser",
+  "original_filename": "ga3in1.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "9b228e758098046580ba17a50eea35e8603ccf4ccc9b01d73e939852b0a14e75",
+  "opk_size": 1596,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAgysc.opk），内容未修改。",
+  "compat_mode": true
+}

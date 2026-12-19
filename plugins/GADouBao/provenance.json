@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GADouBao",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 892,
+  "forum_url": "https://forum.olivos.run/d/892",
+  "original_author": "Poothser",
+  "original_filename": "gadoubao.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "5c825f2d65b4d91d91354b74515f55c2b1618ee7b7c700c39e9b5790423906c9",
+  "opk_size": 4573,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GADouBao.opk），内容未修改。",
+  "compat_mode": true
+}

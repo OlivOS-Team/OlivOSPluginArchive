@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "web_hook",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 214,
+  "forum_url": "https://forum.olivos.run/d/214",
+  "original_author": "NULL",
+  "original_filename": "web-hook.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "c28438681e8a53ca6d42615ad7dfce327bdfef429858185461c98488318cc0c4",
+  "opk_size": 6020,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

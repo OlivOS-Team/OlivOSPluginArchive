@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "talo",
+  "version": "0.0.1",
+  "svn": 1,
+  "forum_topic_id": 392,
+  "forum_url": "https://forum.olivos.run/d/392",
+  "original_author": "NULL",
+  "original_filename": "talo.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "578bc4b3ae06de1491705ca270cf764d71c94056231cbed0fd5237a014f7729a",
+  "opk_size": 16567,
+  "notes": "从论坛附件中提取的 OPK（内层路径：talo.opk），内容未修改。",
+  "compat_mode": false
+}

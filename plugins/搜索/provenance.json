@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "搜索",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 55,
+  "forum_url": "https://forum.olivos.run/d/55",
+  "original_author": "Fitz161",
+  "original_filename": "olivasearch.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "334af95416513e839cb392848be697579eafe99d6c0d43f8f676e66eba7bb7f9",
+  "opk_size": 3198,
+  "notes": "从论坛附件中提取的 OPK，内容未修改。",
+  "compat_mode": true
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "lt_kardkus",
+  "summary": "简单的抽卡插件（OlivOS 插件）",
+  "description": "简单的抽卡插件（OlivOS 插件）\n\n原论坛发布帖：https://forum.olivos.run/d/830（作者：Quanxs）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "entertainment",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/830",
+  "forum_url": "https://forum.olivos.run/d/830",
+  "maintainers": [
+    {
+      "name": "Quanxs"
+    }
+  ],
+  "release": {
+    "asset_name": "lt_kardkus.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

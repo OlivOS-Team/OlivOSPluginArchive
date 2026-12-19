@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "nbnhhsh",
+  "summary": "能不能好好说话-网络拼音首字母缩写查询",
+  "description": "能不能好好说话-网络拼音首字母缩写查询\n\n原论坛发布帖：https://forum.olivos.run/d/146（作者：昨夜惊梦）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/146",
+  "forum_url": "https://forum.olivos.run/d/146",
+  "maintainers": [
+    {
+      "name": "zyjm"
+    }
+  ],
+  "release": {
+    "asset_name": "nbnhhsh.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

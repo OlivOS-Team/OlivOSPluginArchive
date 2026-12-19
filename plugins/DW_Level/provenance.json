@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DW_Level",
+  "version": "1.0.2",
+  "svn": 2,
+  "forum_topic_id": 537,
+  "forum_url": "https://forum.olivos.run/d/537",
+  "original_author": "AmberKeter",
+  "original_filename": "level.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "3f334832c63fc4a96520afe6ff08c03bc2074d4d505ca6859f5849155bde7674",
+  "opk_size": 6856,
+  "notes": "从论坛附件中提取的 OPK（内层路径：Level.opk），内容未修改。",
+  "compat_mode": false
+}

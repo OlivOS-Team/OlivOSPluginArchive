@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Time",
+  "version": "0",
+  "svn": 0,
+  "forum_topic_id": 109,
+  "forum_url": "https://forum.olivos.run/d/109",
+  "original_author": "zyjm",
+  "original_filename": "time.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "d620675f93eba83cc907cd73d9da164282487e48fe5d7bb42365058eb9ae2382",
+  "opk_size": 927,
+  "notes": "原 OPK 缺失 author，按 OlivOS 默认 N/A 处理；从论坛附件提取 OPK（内层：Time.opk）。",
+  "compat_mode": true
+}

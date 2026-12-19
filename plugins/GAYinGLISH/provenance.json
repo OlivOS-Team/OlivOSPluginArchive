@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "GAYinGLISH",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 896,
+  "forum_url": "https://forum.olivos.run/d/896",
+  "original_author": "Poothser",
+  "original_filename": "gayinglish.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "d957c05f34d1d245c88aa5dd2309fac0b59849bbf6f7f255eb7111ff73e0ad6e",
+  "opk_size": 2214,
+  "notes": "从论坛附件中提取的 OPK（内层路径：GAYinGLISH.opk），内容未修改。",
+  "compat_mode": true
+}

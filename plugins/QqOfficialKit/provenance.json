@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "QqOfficialKit",
+  "version": "1.2.0",
+  "svn": 2,
+  "forum_topic_id": 942,
+  "forum_url": "https://forum.olivos.run/d/942",
+  "original_author": "koishi",
+  "original_filename": "qqofficialkit-v120.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "20cbe4c8bcb05b7f62dd4db29b5eaa8d68c821244a3e88908a0573fdad38416d",
+  "opk_size": 133081,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

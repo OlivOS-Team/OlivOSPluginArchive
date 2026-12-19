@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "CheckOlivOS",
+  "summary": "CheckOlivOS插件发布",
+  "description": "CheckOlivOS插件发布\n\n原论坛发布帖：https://forum.olivos.run/d/47（作者：无言HideUsSaveUs）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/47",
+  "forum_url": "https://forum.olivos.run/d/47",
+  "maintainers": [
+    {
+      "name": "HideUsSaveUs"
+    }
+  ],
+  "release": {
+    "asset_name": "CheckOlivOS.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 81
+  }
+}

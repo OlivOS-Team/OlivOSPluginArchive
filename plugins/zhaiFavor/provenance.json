@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiFavor",
+  "version": "1.0.2",
+  "svn": 3,
+  "forum_topic_id": 409,
+  "forum_url": "https://forum.olivos.run/d/409",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhaifavor.rar",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "5fbf21bbb66b913e4abb7f563e7ef56abd7fc0e32de636be430a94baadb9eacb",
+  "opk_size": 3379,
+  "notes": "从论坛 RAR/7Z 附件 zhaifavor.rar 中提取的 OPK（内层：zhaiFavor.opk），内容未修改。",
+  "compat_mode": false
+}

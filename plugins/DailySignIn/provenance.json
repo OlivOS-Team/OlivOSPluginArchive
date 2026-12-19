@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DailySignIn",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 936,
+  "forum_url": "https://forum.olivos.run/d/936",
+  "original_author": "Poothser",
+  "original_filename": "dailysignin.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "7a389f7d159758f5e06c2e8d4ffdd4d15adcd485989ed8e6214738ce2f0752dc",
+  "opk_size": 7181,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

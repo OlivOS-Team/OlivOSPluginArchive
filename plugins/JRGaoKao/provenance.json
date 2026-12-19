@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "JRGaoKao",
+  "version": "1.0.2",
+  "svn": 3,
+  "forum_topic_id": 426,
+  "forum_url": "https://forum.olivos.run/d/426",
+  "original_author": "Lirvis",
+  "original_filename": "jrgaokao-v012fix.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "669926b8190bcb148cf9f6f2673c67a377085e17fadb9c7b8baa93d516ecebf5",
+  "opk_size": 5514,
+  "notes": "从论坛附件中提取的 OPK（内层路径：JRGaoKao.opk），内容未修改。",
+  "compat_mode": false
+}

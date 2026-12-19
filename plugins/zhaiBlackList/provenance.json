@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiBlackList",
+  "version": "1.2.0",
+  "svn": 6,
+  "forum_topic_id": 391,
+  "forum_url": "https://forum.olivos.run/d/391",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhaiblacklist 1.2.0.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "99a0751f9f2588dc10fdaa476f820e7687dacf1be67f8a042e92dca76ad95b24",
+  "opk_size": 4319,
+  "notes": "从论坛附件中提取的 OPK（内层路径：zhaiBlackList.opk），内容未修改。",
+  "compat_mode": false
+}

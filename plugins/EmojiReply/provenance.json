@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "EmojiReply",
+  "version": "0.1.0",
+  "svn": 1,
+  "forum_topic_id": 891,
+  "forum_url": "https://forum.olivos.run/d/891",
+  "original_author": "xiali_baixue",
+  "original_filename": "emojireply.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "8283b5116f0c400578b176d560ad488d91f79bf2d0ca84a802fc15de625963e1",
+  "opk_size": 11263,
+  "notes": "原论坛附件中提取的 OPK，未修改内容。",
+  "compat_mode": false
+}

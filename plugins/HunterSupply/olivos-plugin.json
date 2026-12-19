@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "HunterSupply",
+  "summary": "HunterSupply（韭留美模拟器安全版）OlivOS 插件。",
+  "description": "HunterSupply（韭留美模拟器安全版）OlivOS 插件。\n\n原论坛发布帖：https://forum.olivos.run/d/952（作者：歌靡Abyss）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "entertainment",
+  "tags": [
+    "娱乐"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/952",
+  "forum_url": "https://forum.olivos.run/d/952",
+  "maintainers": [
+    {
+      "name": "2332239652"
+    }
+  ],
+  "release": {
+    "asset_name": "HunterSupply.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 190
+  }
+}

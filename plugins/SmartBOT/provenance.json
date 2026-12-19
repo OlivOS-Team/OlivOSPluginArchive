@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "SmartBOT",
+  "version": "1.0.2",
+  "svn": 94,
+  "forum_topic_id": 130,
+  "forum_url": "https://forum.olivos.run/d/130",
+  "original_author": "zyjm",
+  "original_filename": "smartbot.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "cbc20eac88c21115f5be18000a40e7a3cbb1771b7cd637a74d57b81ea0a4086a",
+  "opk_size": 1212,
+  "notes": "从论坛 ZIP 包内部提取的扁平 OPK 压缩包（重命名为 .opk，内容未修改）。",
+  "compat_mode": false
+}

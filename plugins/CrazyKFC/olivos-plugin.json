@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "CrazyKFC",
+  "summary": "[半成品·等一个奇迹] 疯狂星期四文案推送",
+  "description": "[半成品·等一个奇迹] 疯狂星期四文案推送\n\n原论坛发布帖：https://forum.olivos.run/d/189（作者：Lirvis）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/189",
+  "forum_url": "https://forum.olivos.run/d/189",
+  "maintainers": [
+    {
+      "name": "Lirvis"
+    }
+  ],
+  "release": {
+    "asset_name": "CrazyKFC.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 101
+  }
+}

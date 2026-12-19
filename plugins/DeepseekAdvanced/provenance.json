@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DeepseekAdvanced",
+  "version": "2.0.0",
+  "svn": 6,
+  "forum_topic_id": 873,
+  "forum_url": "https://forum.olivos.run/d/873",
+  "original_author": "2139497594",
+  "original_filename": "deepseekadvanced.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "58434885e17f529fd418ca22fc22702a6c5a2ffbb6b925d0e951c0ca89b1fdf8",
+  "opk_size": 34530,
+  "notes": "从论坛附件中提取的 OPK（内层路径：DeepseekAdvanced.opk），内容未修改。",
+  "compat_mode": false
+}

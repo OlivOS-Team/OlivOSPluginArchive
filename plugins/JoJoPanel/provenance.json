@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "JoJoPanel",
+  "version": "1.5.1",
+  "svn": 1,
+  "forum_topic_id": 951,
+  "forum_url": "https://forum.olivos.run/d/951",
+  "original_author": "buguilu",
+  "original_filename": "jojopanel.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "e56ea974b0ae83e429d8eec60b560bd870d16ff060dcd89fb6ef84d8fc2b0a4e",
+  "opk_size": 1043200,
+  "notes": "原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}

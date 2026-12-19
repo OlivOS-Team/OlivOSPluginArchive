@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivOS_Cirno_BiliLive",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 673,
+  "forum_url": "https://forum.olivos.run/d/673",
+  "original_author": "NULL",
+  "original_filename": "olivos-cirno-bililive.7z",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "c10b8dc221140d512bb8dc8509cd07a6847b19e9cbb519950724427e92d5a688",
+  "opk_size": 7914,
+  "notes": "从论坛 RAR/7Z 附件 olivos-cirno-bililive.7z 中提取的 OPK（内层：OlivOS_Cirno_BiliLive.opk），内容未修改。",
+  "compat_mode": true
+}

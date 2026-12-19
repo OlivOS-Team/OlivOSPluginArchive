@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "MemeNews",
+  "version": "1.4.2",
+  "svn": 1,
+  "forum_topic_id": 950,
+  "forum_url": "https://forum.olivos.run/d/950",
+  "original_author": "buguilu",
+  "original_filename": "memenews.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "af57a2c3939ef3ff7a3ca80c76c9d71e23de614bcfd5ef1a307bc421ef5623b6",
+  "opk_size": 185971,
+  "notes": "原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}

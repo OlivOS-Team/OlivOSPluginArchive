@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "Russianroulette",
+  "version": "0.0.1",
+  "svn": 1,
+  "forum_topic_id": 257,
+  "forum_url": "https://forum.olivos.run/d/257",
+  "original_author": "szzrain",
+  "original_filename": "russianroulette.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "dda316ad3575ecbf168a6ceb39b0c5f674b605804add43a0b7439dd840c21654",
+  "opk_size": 1445,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_russianroulette.opk），内容未修改。",
+  "compat_mode": false
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "namespace": "DeepseekAdvanced",
+  "summary": "深度求索进阶版-DeepseekAdvanced",
+  "description": "深度求索进阶版-DeepseekAdvanced\n\n原论坛发布帖：https://forum.olivos.run/d/873（作者：黑桃A）。本条目为 OlivOS 论坛插件市场版块的延伸归档，OPK 保持原样。",
+  "category": "utility",
+  "tags": [
+    "论坛归档"
+  ],
+  "license": "NOASSERTION",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "homepage": "https://forum.olivos.run/d/873",
+  "forum_url": "https://forum.olivos.run/d/873",
+  "maintainers": [
+    {
+      "name": "2139497594"
+    }
+  ],
+  "release": {
+    "asset_name": "DeepseekAdvanced.opk"
+  },
+  "dependencies": {},
+  "compatibility": {
+    "min_olivos_svn": 100
+  }
+}

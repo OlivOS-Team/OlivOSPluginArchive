@@ -11,6 +11,7 @@
   "archived_by": "OlivOSPluginHubAdmin",
   "archive_basis": "forum_mirror",
   "claim_status": "unclaimed",
+  "compat_mode": false,
   "original_license": "NOASSERTION",
   "opk_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
   "opk_size": 1234,

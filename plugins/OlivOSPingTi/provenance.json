@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "OlivOSPingTi",
+  "version": "0",
+  "svn": 1,
+  "forum_topic_id": 569,
+  "forum_url": "https://forum.olivos.run/d/569",
+  "original_author": "BenzenPenxil",
+  "original_filename": "olivospingti.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "0a62a7edff86a82b78b555e1923c65b629448095fbdfb719a58a7b90723a74b2",
+  "opk_size": 13279,
+  "notes": "从论坛附件中提取的 OPK（内层路径：OlivOSPingTi.opk），内容未修改。",
+  "compat_mode": true
+}

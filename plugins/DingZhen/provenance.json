@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "DingZhen",
+  "version": "1",
+  "svn": 1,
+  "forum_topic_id": 104,
+  "forum_url": "https://forum.olivos.run/d/104",
+  "original_author": "koishi",
+  "original_filename": "dingzhen.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "163403d9ec0707618bc54aa87e6bb340255e69951635a9d222c127be4a55e405",
+  "opk_size": 906,
+  "notes": "原 OPK 缺失 author，按 OlivOS 默认 N/A 处理；使用回复 #4 的最新 OPK；从论坛附件提取 OPK（内层：02_post4_dingzhen.opk）。",
+  "compat_mode": true
+}

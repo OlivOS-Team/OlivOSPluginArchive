@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "NovelAIPainter",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 928,
+  "forum_url": "https://forum.olivos.run/d/928",
+  "original_author": "2332239652",
+  "original_filename": "novelaipainter.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "compat_mode": false,
+  "original_license": "NOASSERTION",
+  "opk_sha256": "051316a2456874d5e008e92a69b59278cfebdd367379d59e0022db17d62f344b",
+  "opk_size": 27932,
+  "notes": "原论坛附件内的 OPK 为套娃打包（app.json 位于 NovelAIPainter/ 目录，内层路径：NovelAIPainter/NovelAIPainter.opk）；已扁平化重打包，移除外层目录，未修改 app.json/main.py 等文件内容。原始内层 OPK SHA-256：1860684fbb06582b9b61ad3767e974d5c4aa364f1147d2bfd84f596496bd10f2。"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "NucleusClock",
+  "version": "0.0.1",
+  "svn": 1,
+  "forum_topic_id": 260,
+  "forum_url": "https://forum.olivos.run/d/260",
+  "original_author": "szzrain",
+  "original_filename": "nucleusclock.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "8fd654759dc4902549c18439bde6ab609ce7738d2a6d9706cf4c50e553a36720",
+  "opk_size": 4343,
+  "notes": "从论坛附件中提取的 OPK（内层路径：01_nucleusclock.opk），内容未修改。",
+  "compat_mode": false
+}

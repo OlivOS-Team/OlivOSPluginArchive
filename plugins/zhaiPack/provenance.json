@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "zhaiPack",
+  "version": "1.0.3",
+  "svn": 4,
+  "forum_topic_id": 417,
+  "forum_url": "https://forum.olivos.run/d/417",
+  "original_author": "zhaijifu67",
+  "original_filename": "zhaipack1.0.3.zip",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "2d1640038e214ab2fd9dc6f670c5cd314f873086622360aec50c11900693b626",
+  "opk_size": 2398,
+  "notes": "从论坛附件中提取的 OPK（内层路径：zhaiPack.opk），内容未修改。",
+  "compat_mode": false
+}

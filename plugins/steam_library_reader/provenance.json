@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "namespace": "steam_library_reader",
+  "version": "1.0.0",
+  "svn": 1,
+  "forum_topic_id": 900,
+  "forum_url": "https://forum.olivos.run/d/900",
+  "original_author": "shengshileihen2",
+  "original_filename": "steam-library-reader.opk",
+  "archived_at": "2026-12-19",
+  "archived_by": "OlivOSPluginHubAdmin",
+  "archive_basis": "forum_mirror",
+  "claim_status": "unclaimed",
+  "original_license": "NOASSERTION",
+  "opk_sha256": "6236e4488aea18304f424b33a090f225bcee0facf208f0cb6c15a44a11231e97",
+  "opk_size": 9510,
+  "notes": "使用回复 #3 的最新 OPK；原论坛 OPK 原文件归档。",
+  "compat_mode": false
+}
